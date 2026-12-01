@@ -1,58 +1,61 @@
-# Hello, I am Andra Pratama 👋
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
-**Junior Full Stack Developer & AI Enthusiast** | Bridging modern web architectures with scalable machine learning integrations.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Andra%20Pratama&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-### 🚀 What I Do
-* **Full Stack Development**: Building responsive interfaces with **React & Tailwind CSS** and robust backends using **Node.js (Express)** and **PHP (Laravel/CodeIgniter)**.
-* **AI & MLOps Integration**: Serving ML models via **FastAPI** and automating CI/CD pipelines using **GitHub Actions & Docker**, with infrastructure monitoring via **Prometheus & Grafana**.
-* **System Integration**: Experienced in implementing secure third-party services, including enterprise-grade **Payment Gateway APIs**.
+<a href="https://github.com/andrapratama05">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=560&lines=Junior+Full+Stack+Developer;AI+%26+Data+Enthusiast;Bridging+web+apps+with+machine+learning" alt="Typing SVG" />
+</a>
 
----
+</div>
 
-### 🛠️ Tech Stack & Tools
+<!-- ===================== WHAT I DO ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="28" /> What I Do
 
-**Frontend:**
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
+**🌐 Web Development**
+- Building responsive interfaces with **React** and **Tailwind CSS**.
+- Developing backends with **Node.js (Express)** and **PHP (Laravel / CodeIgniter)**.
+- Integrating secure third-party services, including enterprise-grade **Payment Gateway APIs**.
 
-**Backend:**
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=flat&logo=laravel&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=flat&logo=codeIgniter&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
+**🤖 AI & Data**
+- Serving machine learning models through **FastAPI**.
+- Automating CI/CD pipelines with **GitHub Actions** and **Docker**.
+- Monitoring services and infrastructure with **Prometheus** and **Grafana**.
 
-**MLOps, Infrastructure & Database:**
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=Prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=flat&logo=grafana&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-4169e1?style=flat&logo=postgresql&logoColor=white)
+<!-- ===================== TECH STACK ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="28" /> Tech Stack
 
----
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=js,react,tailwind&theme=dark" />
 
-### 📊 GitHub Statistics
+**Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel&theme=dark" />
 
-<!-- <details open> to open at first -->
-<details>
-<summary><strong>Main Stats</strong></summary>  
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=andrapratama05&show_icons=true&theme=algolia" alt="Andra's GitHub Stats" />
-</details>
+**AI, Data & MLOps**
+<br/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,docker,githubactions,prometheus,grafana&theme=dark" />
 
-<details>
-<summary><strong>Top Languages</strong></summary>
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=andrapratama05&layout=compact&theme=algolia" alt="Top Languages" />
-</details>
+**Database**
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
 
-<details>
-<summary><strong>Contribution Streak</strong></summary>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=andrapratama05&theme=algolia" alt="GitHub Streak" />
-</details>
+<!-- ===================== GITHUB STATS (OSS Insight) ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="28" /> GitHub Stats
 
----
+<!-- Replace USER_ID (3 places) with your numeric GitHub account ID -->
+<a href="https://ossinsight-next-pingcap.vercel.app/widgets/official/compose-user-dashboard-stats?user_id=143942970" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ossinsight-next-pingcap.vercel.app/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=143942970&image_size=auto&color_scheme=dark" width="771" height="auto">
+    <img alt="Dashboard stats of @andrapratama05" src="https://ossinsight-next-pingcap.vercel.app/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=143942970&image_size=auto&color_scheme=light" width="771" height="auto">
+  </picture>
+</a>
 
-### 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/andrapratama05/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:andrapratama0105@gmail.com)
+<!-- ===================== CONTACT ===================== -->
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Envelope%20with%20Arrow.png" width="28" /> Let's Connect
+
+<a href="https://www.linkedin.com/in/andrapratama05/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:andrapratama0105@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
